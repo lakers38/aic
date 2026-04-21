@@ -36,6 +36,14 @@ ros-kilted-std-srvs = "*"
 ros-kilted-tf2-ros-py = "*"
 setuptools = ">=71.0.0,<81.0.0"                                                        # required by lerobot==0.4.3
 
+[pypi-options]
+extra-index-urls = ["https://download.pytorch.org/whl/cu128"]
+index-strategy = "unsafe-best-match"
+
+[pypi-options.dependency-overrides]
+torch = "==2.7.1"
+torchvision = "==0.22.1"
+
 [pypi-dependencies]
 huggingface-hub = { version = "~=1.7" }
 lerobot = "==0.5.1"
